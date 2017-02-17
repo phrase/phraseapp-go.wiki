@@ -2,7 +2,7 @@ Example usage of the phraseapp-go library to upload files why do not use a trans
 
 Usage: `go run sync-files.go --dir <path_to_directory>`
 
-```
+```go
 package main
 
 import (
